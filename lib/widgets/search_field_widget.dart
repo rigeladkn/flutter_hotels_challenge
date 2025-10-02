@@ -10,7 +10,6 @@ class SearchFieldWidget extends AnimatedWidget{
   Widget build(BuildContext context) {
     final size = MediaQuery.of(context)!.size;
     double value = 1 - animation.value;
-    log(value.toString());
     return Container(
         decoration: BoxDecoration(
             color: Colors.white.withValues(alpha: 0.2),

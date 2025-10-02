@@ -1,8 +1,8 @@
 import 'dart:developer';
 
-import 'package:cities_challenge/hotels.dart';
-import 'package:cities_challenge/models/hotel_model.dart';
-import 'package:cities_challenge/widgets/hotel_widget.dart';
+import 'package:hotels_challenge/hotels.dart';
+import 'package:hotels_challenge/models/hotel_model.dart';
+import 'package:hotels_challenge/widgets/hotel_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:vector_math/vector_math.dart' as vector;
@@ -112,7 +112,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
   void swipeToDetailsPage(HotelModel hotel) async {
     animationController!.forward();
     await Navigator.push(context, PageRouteBuilder(
-      transitionDuration: Duration(milliseconds: 1500),
+      transitionDuration: Duration(milliseconds: 900),
         reverseTransitionDuration: Duration(milliseconds: 1200),
         pageBuilder: (context,animation,_){
       return FadeTransition(

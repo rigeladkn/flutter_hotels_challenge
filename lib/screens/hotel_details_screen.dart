@@ -1,4 +1,4 @@
-import 'package:cities_challenge/models/hotel_model.dart';
+import 'package:hotels_challenge/models/hotel_model.dart';
 import 'package:flutter/material.dart';
 
 import '../widgets/hotel_widget.dart';
